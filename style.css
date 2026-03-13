@@ -1,0 +1,26 @@
+ .main{
+      height: 1000px;
+      width:1000px;
+    margin:auto;
+    display:flex;
+    background-color: aqua;
+    border: 2px soid red;
+    
+        
+
+    
+    }
+    .main input{
+    width: 300px;
+    padding: 20px;
+    border-radius: 40px;
+    background-color:rgb(238, 255, 0);
+
+    }
+    .main input:hover{
+    background-color:rgb(218, 214, 221);
+    scale: calc(1.2);
+    transition: all 0;
+    cursor:pointer;
+    
+    }

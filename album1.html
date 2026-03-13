@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            height: 400px;
+            width:300px ;
+            border: 10px solid black;
+            box-shadow: 20px 15px 10px palevioletred;
+            
+            margin: auto auto auto;
+            background-image: url(doggy.jpg);
+            background-size: cover;
+
+        
+
+        }
+        input{
+            height: 30px;
+            width: 100%;
+            background-color: aqua;
+            font-size: 18px;
+            color: blue;
+           position: relative;
+            top: -50px;
+            left: 0;
+            opacity: 0;
+            transition: 2s ease-in-out;
+        }
+        .main:hover input{
+            opacity: 1;
+            top: 0;
+        }
+        .box{
+            column-count: 3;
+            
+            
+        }
+        
+
+    </style>
+</head>
+<body>
+    
+
+    <div class="main"> 
+       
+        <input type="button" name="btn" value="Add to Dog">
+    </div>
+    <div class="box">
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+             Aliquam obcaecati tempore eaque quaerat dolorem fugiat repellat in nobis,<br>
+              natus eius explicabo, exercitationem accusantium vel incidunt qui omnis mollitia distinctio eligendi.</p>
+
+              <p> Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+                 A praesentium eaque autem perspiciatis nostrum rem, <br>
+                 incidunt distinctio sed nobis quia harum veniam earum, <br>
+                 cupiditate esse amet nesciunt. Facere, ratione atque!</p>
+    </div>
+</body>
+</html>

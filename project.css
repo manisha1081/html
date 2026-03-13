@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:arial,sans-serif ;
+}
+body{
+    background: skyblue;
+}
+.main{
+    height: 1000px;
+    width:1090px ;
+    max-width: 1100px;
+    display: flex;
+    background-color: rgb(247, 165, 192);
+    margin: 50px auto;
+    gap:40px;
+
+    }
+    .main1{
+        
+        width:1009 ;
+        
+    
+    }
+   
+    
+    .main1 h2{
+        margin-bottom: 15px;
+
+    }
+    .benefits li{
+        margin-bottom: 10px;
+        padding-left: 25px;
+        position:relative;
+    }
+    .benefits li ::before{
+        content: icon;
+        
+        position:absolute;
+        left: 0;
+    }
+    .right{
+        flex: 1;
+
+        
+        border-radius: 8px;
+        
+         
+    }
+    form input,
+    form select{
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 12px;
+        border: 1px solid white;
+        border-radius: 4px;
+    }
+    .check{
+        font-size: 13px;
+        margin-bottom: 10px;
+        display: block;
+    }
+    .captcha{
+        border: 1px solid wheat;
+        padding: 10px;
+        margin:15px;
+        
+    }
+    button{
+        width: 100%;
+        padding: 12px;
+        background: #0099ff;
+        
+        border: none;
+        border-radius: 4px;
+        font-size: 16px;
+        cursor:pointer;
+    }
+    button:hover{
+        background: #007acc;
+    }
+    
+
+
+
+.main1 span{
+    color: rgb(0, 81, 255);
+    margin: auto;
+    text-align: center;
+    
+
+}
+
+
+
+
+ span{
+    color: rgb(85, 161, 8);
+}
+.main2  span{
+    margin: auto;
+    text-align: center;
+    margin-top: 13px;
+    gap: 50px;
+    
+    
+
+    
+    
+
+}
+.checkbox{
+    font-size: 13px;
+    margin-bottom: 12px;
+    color: aliceblue;
+    
+
+}
+
+
+
+
+
+
+
+
+    
+
+    
+
+
+
+    
+
+

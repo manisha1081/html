@@ -1,0 +1,56 @@
+span{
+
+    color:rgb(255, 0, 0);
+    font-size: 60px;
+}
+
+#main3 h3 span{
+    color: blueviolet;
+    font-size: 60px;
+}
+.main form{
+    font-size: 80px;
+
+}
+#frm{
+    color: chocolate;
+    font-size: 60px;
+
+
+}
+.main1 h2, h1, h3{
+    color: rgb(235, 15, 151);
+    font-size: 100px;
+
+
+
+}
+#main3 h3 strong{
+    font-size: 150px;
+    color: brown;
+    
+    
+}
+.main1 h1{
+    color: rgb(72, 255, 0);
+    font-size: 60px;
+}
+form{
+    color: maroon;
+    text-align: center;
+
+}
+.main1{
+    text-align: center;
+}
+
+.main{
+    text-align: center;
+}
+
+    
+    
+    
+
+
+    

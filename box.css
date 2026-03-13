@@ -1,0 +1,52 @@
+.mainbox{
+    height: 2000px;
+    width: 2000;
+    border: 10px solid black;
+    
+    margin: auto;
+    display: flex;
+
+    flex-wrap: wrap;
+    gap: 60px;
+    background-image: url(bird..jpg);
+
+}
+#child1{
+    height: 50px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: rgb(0, 118, 228);
+    margin: auto;
+    padding-bottom: 50px;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    color: brown;
+    font-size: 10px;
+    font-weight: 500;
+
+}
+#child{
+     height: 200px;
+    width: 500px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: aqua;
+    margin: 10px;
+    padding-bottom: 50px;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    color: brown;
+    font-size: 35px;
+    font-weight: 500;
+}
+.mainbox{
+    border-left-color: chartreuse;
+    border-top-color: deeppink;
+    border-right-color: darkorange;
+    border-bottom-color: red ;
+}
+
+    

@@ -1,0 +1,30 @@
+.m1{
+    height: 50px;
+    width: 50px;
+    border: 2px solid greenyellow;
+ 
+    vertical-align: bottom;
+
+}
+.m2{
+    height: 200px;
+    width: 500px;
+    border: 2px solid green;
+     
+    margin: 100px auto;
+    outline-style: dashed;
+}
+.h1{
+    height: 50px;
+    width: 600px;
+    margin: 100px auto;
+    border: 2px solid black;
+    border-radius: 50px;
+    outline: 50px dashed rebeccapurple;
+    outline-offset: 50px;
+    text-decoration-line: line-through;
+
+
+}
+
+
